@@ -10,8 +10,6 @@
 
 ### Acuerdos de equipo
 
-[Acta de reunión de equipo.pdf](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/files/14900662/Acta.de.reunion.de.equipo.pdf)
-
 1. Reunión semanal por Meet los Lunes a las 7:30 pm para revisar y
 distribuir el trabajo de la semana.
 2. Avisar con suficiente tiempo de antelación, vía canal de Whatsapp si se
@@ -43,7 +41,7 @@ inconveniente de ser necesario
 
 ## Inception
 
-## Backlog de Producto
+### Backlog de Producto
 
 | Identificador          | Nombre       | Descripción     | Responsable de detalle |  Responsable de revisión |  Puntos de HU          |
 |------------------------|--------------|-----------------|-------------|-------------|------------|
@@ -56,6 +54,8 @@ inconveniente de ser necesario
 |HU07|Crear un álbum|Como coleccionista quiero agregar un álbum al listado|Andrés García|Felipe Valencia| 21 |
 |HU09|Comentar un álbum|Como coleccionista quiero comentar un album para dar a conocer mi opinión|Andrés García|Nicolás Potier| 13 |
 
+### Reuniones semanales
+* [Acta de reunión I](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/files/14900662/Acta.de.reunion.de.equipo.pdf)
 
 ## Sprint I
 
