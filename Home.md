@@ -38,3 +38,15 @@ y de moverlas a medida que se avancen. De igual manera cada uno será
 responsable de notificar al equipo en caso de que encuentre algún bloqueo
 para su trabajo, para que entre todos se pueda ayudar para solucionar el
 inconveniente de ser necesario
+
+***
+
+## Inception
+
+## Sprint I
+
+## Sprint II
+
+## Sprint III
+
+
