@@ -58,7 +58,8 @@ inconveniente de ser necesario
 
 ### Reuniones semanales
 * [Acta de reunión I](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/files/14900662/Acta.de.reunion.de.equipo.pdf)
-
+* [Video de reunión II - Planning](https://youtu.be/WFTdblTQuVw)
+* [Video de estimación de historias](https://youtu.be/szG6-SGCKQI)
 ## Sprint I
 
 ## Sprint II
