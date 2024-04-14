@@ -43,6 +43,8 @@ inconveniente de ser necesario
 
 ### Backlog de Producto
 
+[Ir a tareas del backlog](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/issues?q=is%3Aopen+is%3Aissue+label%3Atask+sort%3Acreated-asc)
+
 | Identificador          | Nombre       | Descripción     | Responsable de detalle |  Responsable de revisión |  Puntos de HU          |
 |------------------------|--------------|-----------------|-------------|-------------|------------|
 |HU01|Consultar catálogo de álbumes|Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan|Felipe Valencia|Andrés García| 21 |
