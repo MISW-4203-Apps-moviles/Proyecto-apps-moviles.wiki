@@ -57,9 +57,9 @@ inconveniente de ser necesario
 |HU09|Comentar un álbum|Como coleccionista quiero comentar un album para dar a conocer mi opinión|Andrés García|Nicolás Potier| 13 |
 
 ### Reuniones semanales
-* [Acta de reunión I](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/files/14900662/Acta.de.reunion.de.equipo.pdf)
-* [Video de reunión II - Planning](https://youtu.be/WFTdblTQuVw)
-* [Video de estimación de historias](https://youtu.be/szG6-SGCKQI)
+* [Acta de reunión - Semana 1](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/files/14900662/Acta.de.reunion.de.equipo.pdf)
+* [Video de reunión - Semana 2 - Planning](https://youtu.be/WFTdblTQuVw)
+* [Video de estimación de historias  - Semana 2](https://youtu.be/szG6-SGCKQI)
 ## Sprint I
 
 ## Sprint II
