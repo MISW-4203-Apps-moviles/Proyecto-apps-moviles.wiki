@@ -61,7 +61,7 @@ inconveniente de ser necesario
 * [Video de reunión - Semana 2 - Planning](https://youtu.be/WFTdblTQuVw)
 * [Video de estimación de historias  - Semana 2](https://youtu.be/szG6-SGCKQI)
 
-### Prototipo funcional de la aplicación
+### Prototipo funcional UX/UI de la aplicación
 
 [Link al prototipo](https://www.figma.com/proto/jYhvBpFj6xsXLftn6xjk5s/MISO---Mobile?page-id=54519%3A24506&type=design&node-id=56896-41447&viewport=1394%2C1205%2C0.22&t=yIbj6xSs60XLlHpu-1&scaling=contain&starting-point-node-id=56896%3A41447&show-proto-sidebar=1&mode=design)
 
