@@ -67,6 +67,9 @@ inconveniente de ser necesario
 
 ## Sprint I
 
+### Retrospectiva - Inception
+[Link al board de Miro](https://miro.com/app/board/uXjVKTr3YME=/?share_link_id=814387746139)
+
 ### Reuniones semanales
 [Video de reunión - Semana 3](https://youtu.be/KwdHn0vYANU)
 
