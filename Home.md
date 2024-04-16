@@ -67,6 +67,9 @@ inconveniente de ser necesario
 
 ## Sprint I
 
+### Reuniones semanales
+[Video de reunión - Semana 3](https://youtu.be/KwdHn0vYANU)
+
 ## Sprint II
 
 ## Sprint III
