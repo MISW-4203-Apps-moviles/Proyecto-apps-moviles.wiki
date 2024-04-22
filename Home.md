@@ -68,7 +68,7 @@ inconveniente de ser necesario
 ## Sprint I
 
 ### Estrategia de pruebas
-[DRAFT - Doumento de estrategia de pruebas](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/files/15069159/DRAFT.-.Estrategia.de.Pruebas.-.Apps.Moviles.pdf)
+[DRAFT - Doumento de estrategia de pruebas](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Estrategia-de-Pruebas)
 ### Retrospectiva - Inception
 [Link al board de Miro](https://miro.com/app/board/uXjVKTr3YME=/?share_link_id=814387746139)
 
