@@ -1,4 +1,4 @@
-## PRUEBAS MANUALES DE REGRESIÓN - Sprint 1
+## [DRAFT] PRUEBAS MANUALES DE REGRESIÓN - Sprint 1
 
 Aplicación bajo pruebas (APB) | Vinilos
 -- | --
