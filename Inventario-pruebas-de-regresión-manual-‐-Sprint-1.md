@@ -8,7 +8,7 @@ Ambiente de pruebas | Todas las pruebas se corren en lo siguientes dispositivos:
 
 ### Escenarios de pruebas ejecutados
 
-Identificador de la prueba | Fecha | Tester | Funcionalidad | Requerimiento | Tipo de escenario | Nombre del escenario | ID incidencia 
+Prueba ID | Fecha | Tester | Funcionalidad | Requerimiento | Tipo de escenario | Nombre del escenario | Incidencia ID
 -- | -- | -- | -- | -- | -- | -- | --
 Prueba-1 |   |   |   | Funcional | Positivo | Visualización correcta de listado de Albumes |  
 Prueba-2 |   |   |   | Funcional | Positivo | Visualización correcta del detalle de un álbum |  
