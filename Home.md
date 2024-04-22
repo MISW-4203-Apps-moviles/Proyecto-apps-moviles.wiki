@@ -69,6 +69,9 @@ inconveniente de ser necesario
 
 ### Estrategia de pruebas
 [DRAFT - Doumento de estrategia de pruebas](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Estrategia-de-Pruebas)
+
+[DRAFT - Inventario pruebas de regresión manual - Sprint 1](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Inventario-pruebas-de-regresi%C3%B3n-manual-%E2%80%90-Sprint-1)
+
 ### Retrospectiva - Inception
 [Link al board de Miro](https://miro.com/app/board/uXjVKTr3YME=/?share_link_id=814387746139)
 
