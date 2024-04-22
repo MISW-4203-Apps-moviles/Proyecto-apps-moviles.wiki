@@ -88,7 +88,7 @@ Objetivos:
 
 **3.1.** **Recursos Humanos  
 
-Perfil 1: Ingeniero de Automatización Senior**
+**Perfil 1: Ingeniero de Automatización Senior**
 
 **Nombre**: Andrés García
 
