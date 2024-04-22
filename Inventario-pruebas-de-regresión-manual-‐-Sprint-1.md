@@ -10,8 +10,8 @@ Ambiente de pruebas | Todas las pruebas se corren en lo siguientes dispositivos:
 
 Prueba ID | Fecha | Tester | Funcionalidad | Requerimiento | Tipo de escenario | Nombre del escenario | Incidencia ID
 -- | -- | -- | -- | -- | -- | -- | --
-Prueba-1 |   |   |   | Funcional | Positivo | Visualización correcta de listado de Albumes |  
-Prueba-2 |   |   |   | Funcional | Positivo | Visualización correcta del detalle de un álbum |  
-Prueba-3 |   |   |   | Funcional | Positivo | Visualización correcta del selector de tipo de usuario |  
-Prueba-4 |   |   |   | Funcional | Negativo | Visualización del comportamiento del listado de álbumes con desconexión de la red |  
+QA-1 |   |   |   | Funcional | Positivo | Visualización correcta de listado de Albumes |  
+QA-2 |   |   |   | Funcional | Positivo | Visualización correcta del detalle de un álbum |  
+QA-3 |   |   |   | Funcional | Positivo | Visualización correcta del selector de tipo de usuario |  
+QA-4 |   |   |   | Funcional | Negativo | Visualización del comportamiento del listado de álbumes con desconexión de la red |  
 
