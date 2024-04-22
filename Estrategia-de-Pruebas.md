@@ -39,7 +39,7 @@ Pendiente.
 
 **2.1.** **Objetivos**
 
-- Diseñar pr uebas manuales a través de una documentación de funcionalidades y escenarios que faciliten las pruebas de regresión de los flujos asociados a las funcionalidades core definidas en el punto 1.4.  
+- Diseñar pruebas manuales a través de la documentación de funcionalidades y escenarios que faciliten las pruebas de regresión de los flujos asociados a las funcionalidades core definidas en el punto 1.4.  
 
 - Conducir pruebas automatizadas E2E para detectar y corregir defectos que puedan afectar la experiencia del usuario en las funcionalidades core definidas anteriormente (1.4), y sus respectivos flujos. Estas pruebas también permitirán garantizar que todas las partes del sistema asociadas a las funcionalidades core funcionen de manera integrada.  
 
