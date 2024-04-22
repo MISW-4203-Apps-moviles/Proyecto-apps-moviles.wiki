@@ -12,6 +12,6 @@ Prueba ID | Fecha | Tester | Funcionalidad | Requerimiento | Tipo de escenario |
 -- | -- | -- | -- | -- | -- | -- | --
 Prueba-1 |   |   |   | Funcional | Positivo | Visualización correcta de listado de Albumes |  
 Prueba-2 |   |   |   | Funcional | Positivo | Visualización correcta del detalle de un álbum |  
-Prueba-2 |   |   |   | Funcional | Positivo | Visualización correcta del selector de tipo de usuario |  
-Prueba-2 |   |   |   | Funcional | Negativo | Visualización del comportamiento del listado de álbumes con desconexión de la red |  
+Prueba-3 |   |   |   | Funcional | Positivo | Visualización correcta del selector de tipo de usuario |  
+Prueba-4 |   |   |   | Funcional | Negativo | Visualización del comportamiento del listado de álbumes con desconexión de la red |  
 
