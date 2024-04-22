@@ -86,7 +86,7 @@ Objetivos:
 
 ### 3. Presupuesto de pruebas
 
-**3.1.** **Recursos Humanos  
+**3.1.** **Recursos Humanos**  
 
 **Perfil 1: Ingeniero de Automatización Senior**
 
