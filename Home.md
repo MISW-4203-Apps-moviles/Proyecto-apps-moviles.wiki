@@ -67,6 +67,8 @@ inconveniente de ser necesario
 
 ## Sprint I
 
+### Estrategia de pruebas
+[Doumento de estrategia de pruebas]()
 ### Retrospectiva - Inception
 [Link al board de Miro](https://miro.com/app/board/uXjVKTr3YME=/?share_link_id=814387746139)
 
