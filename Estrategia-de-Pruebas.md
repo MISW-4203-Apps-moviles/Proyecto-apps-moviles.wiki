@@ -212,7 +212,7 @@ Presupuesto total = Costo de Recursos Humanos + Otros Gastos
 
 | **Objetivo** | **Nivel** | **Tipo** | **Técnica** |
 | --- | --- | --- | --- |
-| Diseñar y realizar pruebas manuales a través de una documentación de funcionalidades y escenarios que faciliten las pruebas de regresión de los flujos asociados a las funcionalidades core definidas en el punto 1.4. | Sistema | Funcionales, Caja negra, Mixta | Pruebas manuales para smoke testing |
+| Diseñar y realizar pruebas manuales a través de una documentación de funcionalidades y escenarios que faciliten las pruebas de regresión de los flujos asociados a las funcionalidades core definidas en el punto 1.4. | Sistema | Funcionales, Caja negra, Mixta | Pruebas de regresión manual |
 | Conducir pruebas automatizadas E2E para detectar y corregir defectos que puedan afectar la experiencia del usuario en las funcionalidades core definidas anteriormente (1.4), y sus respectivos flujos. Estas pruebas también permitirán garantizar que todas las partes del sistema asociadas a las funcionalidades core funcionen de manera integrada. | Sistema | Funcionales, Caja negra, mixta | APIs de automatización |
 | Implementar generación de datos aleatorios y así validar escenarios con datos inesperados o no predecibles y situaciones de límite | Sistema | Funcionales, Caja negra, Mixta | APIs de automatización |
 
