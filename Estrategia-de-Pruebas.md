@@ -224,7 +224,7 @@ Presupuesto total = Costo de Recursos Humanos + Otros Gastos
 
 A continuación se lista la distribución de esfuerzo a lo largo de las ocho semanas para la implementación de los objetivos mencionados anteriormente. El enfoque de esta estrategia como se ha mostrado anteriormente es la realización de pruebas automatizadas, mayoritariamente end to end y de sistema.
 
-**Sprint 1: Implementación y ejecución de pruebas automatizadas E2E, y pruebas de regresión manual*
+**Sprint 1: Implementación y ejecución de pruebas automatizadas E2E, y pruebas de regresión manual**
 
 **Duración 2 semanas**
 
