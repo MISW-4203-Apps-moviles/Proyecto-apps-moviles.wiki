@@ -76,7 +76,8 @@ inconveniente de ser necesario
 [Link al board de Miro](https://miro.com/app/board/uXjVKTr3YME=/?share_link_id=814387746139)
 
 ### Reuniones semanales
-[Video de reunión - Semana 3](https://youtu.be/KwdHn0vYANU)
+- [Video de reunión - Semana 3](https://youtu.be/KwdHn0vYANU)
+- [Video de reunión - Semana 4](https://youtu.be/tL5DgopZG-g)
 
 ## Sprint II
 
