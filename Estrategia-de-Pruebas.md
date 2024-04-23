@@ -17,22 +17,6 @@
 - Listado y detalle de artistas (todos los usuarios)
 - Listado y detalle de coleccionistas (todos los usuarios)
 
-**1.5.** **Diagrama de Arquitectura:**
-
-Pendiente
-
-**1.6.** **Diagrama de Contexto**
-
-Pendiente
-
-**1.7.** **Modelo de Datos**
-
-Pendiente (si aplica)
-
-**1.8.** **Modelo de GUI:**
-
-Pendiente.
-
 ***
 
 ### 2. Contexto de la estrategia de pruebas
