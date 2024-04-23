@@ -99,7 +99,7 @@ Objetivos:
 
 **Habilidades Técnicas:**
 
-- Especializada en pruebas automatizadas con herramientas como TestNG, Protractor y Robot Framework.
+- Especializada en pruebas automatizadas con herramientas como Kraken, Espreso y Robot Framework.
 - Conocimientos avanzados en lenguajes de programación como JavaScript, Python y C#.
 - Experiencia en diseño y mejora de frameworks de automatización º personalizados.
 - Habilidad en el uso de sistemas de control de versiones como Git y Mercurial.
