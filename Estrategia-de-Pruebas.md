@@ -171,14 +171,6 @@ Experiencia: 7 años en ingeniería de software y pruebas.
 - 3 Computadores para pruebas Apple Mac OS Ventura 13.6.1 Procesador M1 Max 32GM RAM 1TB de capacidad
 - 1 Computador para pruebas PC, Windows 11 32GB RAM 1TB de capacidad, Intel de 9 núcleos  
 
-**Servidores:**
-
-- Servicio Amazon EC2 t2.micro Ubuntu 22.04 para ejecución del ambiente de pruebas
-- Servicio Amazon S3 para almacenamiento de archivos estáticos (Imágenes, Estilos CSS, JavaScript)
-- Amazon RDS (Relational Database Service) con soporte para PostgreSQL
-- Servicio AWS CodeDeploy para el building y despliegue de la aplicación GHOST en el servidor de pruebas.
-- Servicio en la nube con Github para versionamiento GIT  
-
 **Dispositivos Móviles:**
 
 - Motorola Droid Maxx con Android 5 (API 21) Lollipop
@@ -232,14 +224,14 @@ Presupuesto total = Costo de Recursos Humanos + Otros Gastos
 
 A continuación se lista la distribución de esfuerzo a lo largo de las ocho semanas para la implementación de los objetivos mencionados anteriormente. El enfoque de esta estrategia como se ha mostrado anteriormente es la realización de pruebas automatizadas, mayoritariamente end to end y de sistema.
 
-**Sprint 1: Implementación y ejecución de pruebas automatizadas E2E, y pruebas manuales de smoke**
+**Sprint 1: Implementación y ejecución de pruebas automatizadas E2E, y pruebas de regresión manual*
 
 **Duración 2 semanas**
 
 Ingenieros Senior (3 y 4): Se enfocarán en la configuración y ejecución de las pruebas E2E asociadas a componentes y escenarios del sprint, pruebas de regresión manual y la documentación de las incidencias encontradas.  
 <br/>Ingenieros Senior (1 y 2): Se enfocarán en la documentación de los escenarios de prueba.
 
-**Sprint 2: Pruebas E2E incluyendo estrategias de Datos Aleatorios con kotlin-faker, y pruebas manuales de smoke.**
+**Sprint 2: Pruebas E2E incluyendo estrategias de Datos Aleatorios con kotlin-faker, y pruebas de regresión manual.**
 
 **Duración 2 semanas**
 
@@ -247,6 +239,6 @@ Ingenieros Senior (1 y 2): Se enfocarán en la ejecución de las pruebas E2E aso
 
 Ingenieros Senior (2 y 4): Implementación y configuración de kotlin-faker
 
-**Sprint 3: Pruebas E2E incluyendo estrategias de Datos Aleatorios con kotlin-faker, y pruebas manuales de smoke.**
+**Sprint 3: Pruebas E2E incluyendo estrategias de Datos Aleatorios con kotlin-faker, y pruebas de regresión manual.**
 
 Ingenieros Senior (1 y 2): Se enfocarán en la ejecución de las pruebas E2E asociadas a componentes y escenarios del sprint, pruebas de regresión manual, y la documentación de las incidencias encontradas.
