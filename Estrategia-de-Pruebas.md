@@ -40,7 +40,7 @@ Duración: 2 semanas
 Objetivos:
 
 - Documentar los escenarios de pruebas de regresión de la aplicación a usarse durante los diferentes sprints, realizar estas pruebas sobre las funcionalidades y escenarios asociados a la entrega de este sprint, y documentar los hallazgos.
-- Configuración, implementación y ejecución de frameworks de pruebas end-to-end (E2E) utilizando Jetpack Compose Testing APIs y JUnit para validar la funcionalidad de la aplicación en los escenarios asociados a las funcionalidades de las historias asociadas al entregable del sprint
+- Configuración, implementación y ejecución de frameworks de pruebas end-to-end (E2E) utilizando Jetpack Compose Testing APIs (ComposeTestRule) y JUnit para validar la funcionalidad de la aplicación en los escenarios asociados a las funcionalidades de las historias asociadas al entregable del sprint
 
 **Sprint 2**
 
