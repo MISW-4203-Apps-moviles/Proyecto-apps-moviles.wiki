@@ -56,7 +56,7 @@ inconveniente de ser necesario
 |HU07|Crear un álbum|Como coleccionista quiero agregar un álbum al listado|Andrés García|Felipe Valencia| 21 |
 |HU09|Comentar un álbum|Como coleccionista quiero comentar un album para dar a conocer mi opinión|Andrés García|Nicolás Potier| 13 |
 
-### Reuniones semanales
+### Reuniones semanales - Inception
 * [Acta de reunión - Semana 1](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/files/14900662/Acta.de.reunion.de.equipo.pdf)
 * [Video de reunión - Semana 2 - Planning](https://youtu.be/WFTdblTQuVw)
 * [Video de estimación de historias  - Semana 2](https://youtu.be/szG6-SGCKQI)
