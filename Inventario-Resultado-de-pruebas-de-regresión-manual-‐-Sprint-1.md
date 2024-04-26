@@ -1,4 +1,4 @@
-## [DRAFT] Pruebas manuales de regresión - Sprint 1
+## Pruebas manuales de regresión - Sprint 1
 
 Aplicación bajo pruebas (APB) | Vinilos
 -- | --
