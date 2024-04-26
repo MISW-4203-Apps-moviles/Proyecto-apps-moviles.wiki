@@ -1,4 +1,4 @@
-## Aplicación Móvil 'Vinilos'
+# Aplicación Móvil 'Vinilos'
 ### Integrantes
 
 | Nombre                            | Correo                            |
