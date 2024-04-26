@@ -65,6 +65,9 @@ inconveniente de ser necesario
 
 [Link al prototipo](https://www.figma.com/proto/jYhvBpFj6xsXLftn6xjk5s/MISO---Mobile?page-id=54519%3A24506&type=design&node-id=56896-41447&viewport=1394%2C1205%2C0.22&t=yIbj6xSs60XLlHpu-1&scaling=contain&starting-point-node-id=56896%3A41447&show-proto-sidebar=1&mode=design)
 
+### Retrospectiva - Inception
+[Link al board de Miro](https://miro.com/app/board/uXjVKTr3YME=/?share_link_id=814387746139)
+
 ## Sprint I
 
 ### Estrategia de pruebas
@@ -74,12 +77,6 @@ inconveniente de ser necesario
 
 [Inventario - resultados de pruebas automatizadas E2E - Sprint 1](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Inventario---resultado-de-pruebas-automatizadas-E2E-%E2%80%90-Sprint-1)
 
-
-
-
-
-### Retrospectiva - Inception
-[Link al board de Miro](https://miro.com/app/board/uXjVKTr3YME=/?share_link_id=814387746139)
 
 ### Reuniones semanales - Sprint 1
 - [Video de reunión - Semana 3](https://youtu.be/KwdHn0vYANU)
