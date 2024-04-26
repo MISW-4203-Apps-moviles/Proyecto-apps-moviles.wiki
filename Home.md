@@ -39,7 +39,7 @@ inconveniente de ser necesario
 
 ***
 
-## Inception
+# Inception (Semanas 1 y 2)
 
 ### Backlog de Producto
 
@@ -68,7 +68,7 @@ inconveniente de ser necesario
 ### Retrospectiva - Inception
 [Link al board de Miro](https://miro.com/app/board/uXjVKTr3YME=/?share_link_id=814387746139)
 
-## Sprint I
+# Sprint I (semanas 2 y 3)
 
 ### Estrategia de pruebas
 [Doumento de estrategia de pruebas](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Estrategia-de-Pruebas)
