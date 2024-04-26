@@ -1,4 +1,4 @@
-## Estrategia de Pruebas \[DRAFT\]
+## Estrategia de Pruebas
 
 
 ### 1. Aplicación bajo pruebas
