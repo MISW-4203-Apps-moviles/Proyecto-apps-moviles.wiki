@@ -70,7 +70,7 @@ inconveniente de ser necesario
 ### Estrategia de pruebas
 [DRAFT - Doumento de estrategia de pruebas](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Estrategia-de-Pruebas)
 
-[Inventario pruebas de regresión manual - Sprint 1](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Inventario-pruebas-de-regresi%C3%B3n-manual-%E2%80%90-Sprint-1)
+[Inventario pruebas de regresión manual - Sprint 1](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Inventario-Resultado-de-pruebas-de-regresi%C3%B3n-manual-%E2%80%90-Sprint-1)
 
 [Inventario/Resultados de pruebas automatizadas E2E - Sprint 1](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Inventario---resultado-de-pruebas-E2E-%E2%80%90-Sprint-1)
 
