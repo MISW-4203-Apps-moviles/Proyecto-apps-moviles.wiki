@@ -72,7 +72,7 @@ inconveniente de ser necesario
 
 [Inventario - resultados de pruebas de regresión manual - Sprint 1](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Inventario-Resultado-de-pruebas-de-regresi%C3%B3n-manual-%E2%80%90-Sprint-1)
 
-[Inventario - resultados de pruebas automatizadas E2E - Sprint 1](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Inventario---resultado-de-pruebas-E2E-%E2%80%90-Sprint-1)
+[Inventario - resultados de pruebas automatizadas E2E - Sprint 1](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Inventario---resultado-de-pruebas-automatizadas-E2E-%E2%80%90-Sprint-1)
 
 
 
