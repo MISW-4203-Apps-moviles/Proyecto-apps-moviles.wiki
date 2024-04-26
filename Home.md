@@ -45,6 +45,8 @@ inconveniente de ser necesario
 
 [Ir a tareas del backlog](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/issues?q=is%3Aopen+is%3Aissue+label%3Atask+sort%3Acreated-asc)
 
+[Ir al tablero de las actividades](https://github.com/orgs/MISW-4203-Apps-moviles/projects/1)
+
 | Identificador          | Nombre       | Descripción     | Responsable de detalle |  Responsable de revisión |  Puntos de HU          |
 |------------------------|--------------|-----------------|-------------|-------------|------------|
 |HU01|Consultar catálogo de álbumes|Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan|Felipe Valencia|Andrés García| 21 |
@@ -69,6 +71,8 @@ inconveniente de ser necesario
 [Link al board de Miro](https://miro.com/app/board/uXjVKTr3YME=/?share_link_id=814387746139)
 
 # Sprint I (semanas 2 y 3)
+### Tablero de actividades
+[Ir al tablero de las actividades](https://github.com/orgs/MISW-4203-Apps-moviles/projects/1)
 
 ### Estrategia de pruebas
 [Doumento de estrategia de pruebas](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Estrategia-de-Pruebas)
