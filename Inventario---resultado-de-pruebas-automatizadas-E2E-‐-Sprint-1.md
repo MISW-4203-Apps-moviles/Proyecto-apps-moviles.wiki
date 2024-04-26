@@ -1,4 +1,4 @@
-## [DRAFT] Inventario - resultado de pruebas automatizadas E2E - Sprint 1
+## Inventario - resultado de pruebas automatizadas E2E - Sprint 1
 
 Aplicación bajo pruebas (APB) | Vinilos
 -- | --
