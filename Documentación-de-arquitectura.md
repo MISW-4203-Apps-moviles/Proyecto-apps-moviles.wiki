@@ -4,7 +4,7 @@
 
 ## Diagrama de componentes - vista funcional
 
-![Vinilos - Component Diagram vpd](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/5b86a1c4-5ad3-44a9-8e30-4ee1b2bc6758)
+![Vinilos - Component Diagram vpd](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/8bf79b45-cbf7-4ea1-b077-b15255d9c44f)
 
 ## Diagrama de paquetes - vista de modulos
 
