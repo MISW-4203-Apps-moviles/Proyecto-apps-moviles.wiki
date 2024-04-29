@@ -15,3 +15,7 @@
 ![Vinilos package diagram vpd](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/38db3e4c-bcad-45ea-b3f3-631421a71894)
 
 
+## Documentación del API
+
+![DTOModel](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/f1d24ab6-1ca6-4bfd-95c3-641cca3be0dc)
+
