@@ -12,5 +12,6 @@
 
 ## Diagrama de paquetes - vista de modulos
 
-![Vinilos package diagram vpd](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/e9ca7c48-40e9-4ca3-bb2f-9a3420d8cdf4)
+![Vinilos package diagram vpd](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/38db3e4c-bcad-45ea-b3f3-631421a71894)
+
 
