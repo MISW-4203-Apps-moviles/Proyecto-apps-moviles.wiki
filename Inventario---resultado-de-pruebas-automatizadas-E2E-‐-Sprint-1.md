@@ -12,5 +12,5 @@ ID | Fecha | Tester | Funcionalidad | Requerimiento | Tipo de escenario | Nombre
 -- | -- | -- | -- | -- | -- | -- | -- | --
 QA1 |  28/04/24 | Nicolás Potier  | Vista de listado de álbumes  | Funcional | Positivo | Flujo para acceder a listado de Albumes | 21|   N/A|  
 QA2 |  28/04/24 | Paula Bohórquez  |  Vista de detalles de un álbum | Funcional | Positivo | Flujo para acceder a detalle de un álbum | 21 |  n/a |   
-QA3 | 26/04/24   | Andrés García  | Vista de selector de tipo de usuario  | Funcional | Positivo | Visualización y funcionalidad correcta del selector de tipo de usuario |  
+QA3 | 26/04/24   | Andrés García  | Vista de selector de tipo de usuario  | Funcional | Positivo | Visualización y funcionalidad correcta del selector de tipo de usuario | 21 |  n/a |  
 
