@@ -8,20 +8,20 @@ Ambiente de pruebas | Todas las pruebas se corren en lo siguientes dispositivos:
 
 ### Escenarios de pruebas ejecutados
 
-ID | Fecha | Tester | Funcionalidad | Requerimiento | Tipo de escenario | Nombre del escenario | API Dispositivo | Incidencia ID
--- | -- | -- | -- | -- | -- | -- | -- | --
-QA1 | 28/04/24  | @pbohorqueza |   | Funcional | Positivo | Visualización correcta de listado de Albumes |  
-QA2 | 28/04/24  | @pbohorqueza |   | Funcional | Positivo | Visualización correcta del detalle de un álbum |  
-QA3 | 28/04/24  | @pbohorqueza  |   | Funcional | Positivo | Visualización correcta del selector de tipo de usuario |  
-QA4 | 28/04/24  | @pbohorqueza  |   | Funcional | Negativo | Visualización del comportamiento del listado de álbumes con desconexión de la red |  
-QA5 | 28/04/24  | @pbohorqueza  |   | Funcional | Negativo | Visualización del comportamiento del listado de álbumes con desconexión de la red |  
-QA6 | 28/04/24  | @pbohorqueza  |   | Funcional | Negativo | Visualización del comportamiento del listado de álbumes con desconexión de la red |  
-QA7 | 28/04/24  | @pbohorqueza  |   | Funcional | Negativo | Visualización del comportamiento del listado de álbumes con desconexión de la red |  
-QA8 | 28/04/24  | @pbohorqueza  |   | Funcional | Negativo | Visualización del comportamiento del listado de álbumes con desconexión de la red |  
-QA9 | 28/04/24  | @nipoanz | Listado de álbumes como coleccionista | Funcional | Positivo | API 21 - API 24 - API 25 |
-QA10 | 28/04/24  | @nipoanz | Listado de Álbumes como visitante | Funcional | Positivo | API 21 - API 24 - API 25 |
-QA11 | 28/04/24  | @nipoanz | Listado de Álbumes con wifi | Funcional | Positivo | API 21 - API 24 - API 25 |
-QA12 | 28/04/24  | @nipoanz | Listado de Álbumes con datos móviles | Funcional | Positivo | API 21 - API 24 - API 25 |
-QA13 | 28/04/24  | @nipoanz | Listado de Álbumes sin conexión  | Funcional | Negativo | API 21 - API 24 - API 25 |
-QA14 | 28/04/24  | @nipoanz | Listado de Álbumes con pantalla en horizontal | Funcional | Positivo | API 21 - API 24 - API 25 |
+ID | Fecha | Tester | Funcionalidad | Requerimiento | Tipo de escenario | Nombre del escenario | API Dispositivo | Incidencia ID | Evidencia Video
+-- | -- | -- | -- | -- | -- | -- | -- | -- | --
+QA1 | 28/04/24  | @pbohorqueza |   | Funcional | Positivo | Visualización correcta de listado de Albumes |  |  
+QA2 | 28/04/24  | @pbohorqueza |   | Funcional | Positivo | Visualización correcta del detalle de un álbum | |   
+QA3 | 28/04/24  | @pbohorqueza  |   | Funcional | Positivo | Visualización correcta del selector de tipo de usuario |  |  
+QA4 | 28/04/24  | @pbohorqueza  |   | Funcional | Negativo | Visualización del comportamiento del listado de álbumes con desconexión de la red | |   
+QA5 | 28/04/24  | @pbohorqueza  |   | Funcional | Negativo | Visualización del comportamiento del listado de álbumes con desconexión de la red | |   
+QA6 | 28/04/24  | @pbohorqueza  |   | Funcional | Negativo | Visualización del comportamiento del listado de álbumes con desconexión de la red |  |  
+QA7 | 28/04/24  | @pbohorqueza  |   | Funcional | Negativo | Visualización del comportamiento del listado de álbumes con desconexión de la red | |   
+QA8 | 28/04/24  | @pbohorqueza  |   | Funcional | Negativo | Visualización del comportamiento del listado de álbumes con desconexión de la red |  |  
+QA9 | 28/04/24  | @nipoanz | Listado de álbumes como coleccionista | Funcional | Positivo | Navegación satisfactoria al listado de álbumes como usuario coleccionista | API 21 - API 24 - API 25 | - |  [Link-video](https://drive.google.com/drive/folders/1zK_DtTB00qtAUbOzR2UPAHWvg7WRkh3H?usp=sharing)
+QA10 | 28/04/24  | @nipoanz | Listado de Álbumes como visitante | Funcional | Positivo | Navegación satisfactoria al listado de álbumes como usuario visitante | API 21 - API 24 - API 25 | - | [Link-video](https://drive.google.com/drive/folders/1zK_DtTB00qtAUbOzR2UPAHWvg7WRkh3H?usp=sharing) 
+QA11 | 28/04/24  | @nipoanz | Listado de Álbumes con wifi | Funcional | Positivo | Visualización correcta del listado de álbumes con conexión wifi | API 21 - API 24 - API 25 | - |  [Link-video](https://drive.google.com/drive/folders/1zK_DtTB00qtAUbOzR2UPAHWvg7WRkh3H?usp=sharing)
+QA12 | 28/04/24  | @nipoanz | Listado de Álbumes con datos móviles | Funcional | Positivo  | Visualización correcta del listado de álbumes con datos móviles | API 21 - API 24 - API 25 | - |  [Link-video](https://drive.google.com/drive/folders/1zK_DtTB00qtAUbOzR2UPAHWvg7WRkh3H?usp=sharing)
+QA13 | 28/04/24  | @nipoanz | Listado de Álbumes sin conexión  | Funcional | Negativo | Visualización incorrecta del listado de álbumes cuando no hay conexión wifi | API 21 - API 24 - API 25 | - |  [Link-video](https://drive.google.com/drive/folders/1zK_DtTB00qtAUbOzR2UPAHWvg7WRkh3H?usp=sharing)
+QA14 | 28/04/24  | @nipoanz | Listado de Álbumes con pantalla en horizontal | Funcional | Positivo | Visualización correcta del listado de los álbumes cuando el teléfono está en posición horizontal | API 21 - API 24 - API 25 | - | [Link-video](https://drive.google.com/drive/folders/1zK_DtTB00qtAUbOzR2UPAHWvg7WRkh3H?usp=sharing)
 
