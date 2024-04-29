@@ -10,8 +10,7 @@ Ambiente de pruebas | Todas las pruebas se corren en lo siguientes dispositivos:
 
 ID | Fecha | Tester | Funcionalidad | Requerimiento | Tipo de escenario | Nombre del escenario | API Dispositivo | Incidencia ID
 -- | -- | -- | -- | -- | -- | -- | -- | --
-QA1 |   |   |   | Funcional | Positivo | Visualización correcta de listado de Albumes |  
-QA2 |   |   |   | Funcional | Positivo | Visualización correcta del detalle de un álbum |  
-QA3 |   |   |   | Funcional | Positivo | Visualización correcta del selector de tipo de usuario |  
-QA4 |   |   |   | Funcional | Negativo | Visualización del comportamiento del listado de álbumes con desconexión de la red |  
+QA1 |  28/04/24 | Nicolás Potier  | Vista de listado de álbumes  | Funcional | Positivo | Visualización correcta de listado de Albumes | 21|   N/A|  
+QA2 |  28/04/24 | Paula Bohórquez  |  Vista de detalles de un álbum | Funcional | Positivo | Visualización correcta del detalle de un álbum | 21 |  n/a |   
+QA3 | 26/04/24   | Andrés García  | Vista de selector de tipo de usuario  | Funcional | Positivo | Visualización correcta del selector de tipo de usuario |  
 
