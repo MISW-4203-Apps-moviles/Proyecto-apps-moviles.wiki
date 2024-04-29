@@ -10,7 +10,7 @@ Ambiente de pruebas | Todas las pruebas se corren en lo siguientes dispositivos:
 
 ID | Fecha | Tester | Funcionalidad | Requerimiento | Tipo de escenario | Nombre del escenario | API Dispositivo | Incidencia ID
 -- | -- | -- | -- | -- | -- | -- | -- | --
-QA1 |  28/04/24 | Nicolás Potier  | Vista de listado de álbumes  | Funcional | Positivo | Visualización correcta de listado de Albumes | 21|   N/A|  
-QA2 |  28/04/24 | Paula Bohórquez  |  Vista de detalles de un álbum | Funcional | Positivo | Visualización correcta del detalle de un álbum | 21 |  n/a |   
-QA3 | 26/04/24   | Andrés García  | Vista de selector de tipo de usuario  | Funcional | Positivo | Visualización correcta del selector de tipo de usuario |  
+QA1 |  28/04/24 | Nicolás Potier  | Vista de listado de álbumes  | Funcional | Positivo | Flujo para acceder a listado de Albumes | 21|   N/A|  
+QA2 |  28/04/24 | Paula Bohórquez  |  Vista de detalles de un álbum | Funcional | Positivo | Flujo para acceder a detalle de un álbum | 21 |  n/a |   
+QA3 | 26/04/24   | Andrés García  | Vista de selector de tipo de usuario  | Funcional | Positivo | Visualización y funcionalidad correcta del selector de tipo de usuario |  
 
