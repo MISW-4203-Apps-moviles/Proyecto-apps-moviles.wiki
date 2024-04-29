@@ -1,6 +1,7 @@
 ## Diagrama de clases - vista funcional
 
-![Vinilos - class Diagram vpd](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/da1e164b-feac-4722-b4d6-9667cadefcfb)
+![Vinilos - class Diagram vpd](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/6e91f5f1-aaf4-4aa9-bd69-eb4cb42c54f2)
+
 
 
 
