@@ -97,6 +97,10 @@ inconveniente de ser necesario
 
 ### Retrospectiva Sprint I
 - [Link a la restrospectiva en Miro](https://miro.com/app/board/uXjVKNoWTUU=/)
+- Burndown Chart
+
+![BDN](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142272766/76dec959-6157-45fb-abca-a61023eb97cc)
+
 
 ## Sprint III
 
