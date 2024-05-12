@@ -61,3 +61,6 @@ Conclusiones y bugs reportados:
 Se abre un ticket con el fin de optimizar el svg.
 
 [Ir a la incidencia](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/issues/109)
+
+3. El procesamiento adicional que se detecta cada vez que se carga el contenido dinámico no debería hacerse todo el tiempo. por lo que se determina que utilizar cache evita hacer el roundtrip innecesario al servidor y su posterior procesamiento cada vez que se carga la información.
+[Ir a la incidencia](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/issues/110)
