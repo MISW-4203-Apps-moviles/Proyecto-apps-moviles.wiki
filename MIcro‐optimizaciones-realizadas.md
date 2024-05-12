@@ -9,22 +9,24 @@ Una vez se configura la herramienta y se hace un primer scan, solo se detectan e
 
 De acuerdo a esto, se priorizan y asignan las micro-optimizaciones y se crean PRs para realizar estas tareas:
 https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/pull/104
-
+<br>
+<br>
 Y de igual manera el mismo PR nos permite visualizar en el pipeline de integración contínua, que se han limpiado estos issues encontrados por **Sonar Cloud**
 
 <img width="924" alt="chore micro-optimizaciones #104" src="https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/9b492eed-4d3d-4d4f-a6d1-5f6e1a320620">
-
-
+<br>
+<br>
 Para los nuevos PRs revisamos la consola de Sonar Cloud y anticipamos posibles errores que puedan encontrarse:
 
 <img width="1363" alt="Screenshot 2024-05-12 at 12 52 09 PM" src="https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/00e625c4-865d-4132-b389-c3af483f86c5">
 
-
+<br>
+<br>
 Finalmente se revisan limpian los issues del PR para que pueda ser mezclado en develop:
 
 <img width="1341" alt="Featurehu03 #102" src="https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/8edb6231-be14-449c-a8bc-f2f865f3577c">
-
-
+<br>
+<br>
 Como complemento a Sonar Cloud, también se utilizó Android Lint mediante la opción de code inspect y code analysis, encontrándose algunos issues adicionales también asociados a prácticas de código, y declaraciones no usadas.
 
 <img width="1317" alt="Screenshot 2024-05-12 at 1 09 54 PM" src="https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/fe3009c9-9815-4da1-9ec0-6cfa4581aaf8">
