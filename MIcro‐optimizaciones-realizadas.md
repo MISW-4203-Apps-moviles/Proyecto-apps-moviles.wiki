@@ -19,8 +19,14 @@ Para los nuevos PRs revisamos la consola de Sonar Cloud y anticipamos posibles e
 
 <img width="1363" alt="Screenshot 2024-05-12 at 12 52 09 PM" src="https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/00e625c4-865d-4132-b389-c3af483f86c5">
 
+Finalmente se revisan limpian los issues del PR para que pueda ser mezclado en develop:
+
 <img width="1341" alt="Featurehu03 #102" src="https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/8edb6231-be14-449c-a8bc-f2f865f3577c">
 
+
+Como complemento a Sonar Cloud, también se utilizó Android Lint mediante la opción de code inspect y code analysis, encontrándose algunos issues adicionales también asociados a prácticas de código, y declaraciones no usadas.
+
+<img width="1317" alt="Screenshot 2024-05-12 at 1 09 54 PM" src="https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/fe3009c9-9815-4da1-9ec0-6cfa4581aaf8">
 
 
 
