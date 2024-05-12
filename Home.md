@@ -94,6 +94,7 @@ inconveniente de ser necesario
 ### Reuniones semanales
 
 - [Video de reunión - Semana 5](https://youtu.be/HH_TmqEgA3Y)
+- [Video de reunión - Semana 6](https://youtu.be/yESLCqFLK5Q)
 
 ### Retrospectiva Sprint I
 - [Link a la restrospectiva en Miro](https://miro.com/app/board/uXjVKNoWTUU=/)
