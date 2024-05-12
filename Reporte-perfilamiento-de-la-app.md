@@ -17,13 +17,35 @@ API 31 - Snow Cone - Samsung Galaxy S7
 Las siguientes gráficas muestran los resultados realizados por la herramienta Profiler. En la ejecución del perfilamiento se navegaron todas las pantallas en el siguiente orden:
 
 
-| Pantalla | Funcionalidad |
-| --- | --- |
-| Selección de tipo de usuario | Se inicia la app, se despliega el layout y se hace click en el botòn "visitante"  |
-| Listado de álbumes | Se hace scroll via swipe gesture, se seleccciona el último álbum |
-| Detalle de álbum | Se presiona el botón coleccionistas en la navegación principal |
-| Listado de coleccionistas | Se presiona el botón Artistas en la navegación principal  |
-| Listado de artistas | Se selecciona el primer artista del listado  |
-| Detalle de artista | Se visualiza el contenido, se presiona el botón regresar dos veces |
-| Selección de tipo de usuario | Se inicia la app, se despliega el layout y se hace click en el botòn "visitante"  |
-| Listado de álbumes | Se hace scroll via swipe gesture, se seleccciona el último álbum |
+| Paso | Pantalla | Funcionalidad |
+| --- | --- | --- |
+| 1 | Selección de tipo de usuario | Se inicia la app, se despliega el layout y se hace click en el botòn "visitante"  |
+| 2 | Listado de álbumes | Se hace scroll via swipe gesture, se seleccciona el último álbum |
+| 3 | Detalle de álbum | Se presiona el botón coleccionistas en la navegación principal |
+| 4 | Listado de coleccionistas | Se presiona el botón Artistas en la navegación principal  |
+| 5 | Listado de artistas | Se selecciona el primer artista del listado  |
+| 6 | Detalle de artista | Se visualiza el contenido, se presiona el botón regresar dos veces |
+| 7 | Selección de tipo de usuario | Se inicia la app, se despliega el layout y se hace click en el botòn "visitante"  |
+| 8 | Listado de álbumes | Se hace scroll via swipe gesture, se seleccciona el último álbum |
+
+
+### Resultados
+
+1. Consumo de CPU y memoria
+<img width="1124" alt="1" src="https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/b88c3534-2d79-4ef1-8659-17c1e195f2cf">
+
+Observaciones:
+No hay un consumo significativo de CPU y memoria. Sin embargo, no se espera una asignación de memoria inicial de 128MB, se procede a revisar otras gráficas para detectar la posible causa.
+
+2. Asignaciones de memoria
+<img width="927" alt="4-memory" src="https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/733ec4ef-4360-432c-8e82-97881e728e42">
+
+3. Consumo de CPU y threads (%)
+<img width="1111" alt="3-threads" src="https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/ce5d5f78-f144-48b9-844b-49e33a7954e9">
+
+4. Asignación de memoria por componente 
+<img width="1404" alt="5-memory-allocation" src="https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/e9d52712-eb46-4567-b5fc-856f69d39b0d">
+
+
+Observaciones:
+De nueva se observa un consumo adecuado de memoria en la actividad principal (MainActivity). Sin embargo se observa una asignación adicional cada vez que se realizan las siguientes acciones tanto como de procesamiento (CPU) como de asignación de memoria : Pantalla de de selección de usuario (pasos 1 y 7). Adicional a esto hay una asignación reiterativa de memoria cada vez que se despliega la información en los listados y en los detalles.
