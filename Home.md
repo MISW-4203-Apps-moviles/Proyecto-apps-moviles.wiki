@@ -106,10 +106,10 @@ inconveniente de ser necesario
 - [Documento del diseño arquitectónico - Sprint 2](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Dise%C3%B1o-arquitect%C3%B3nico-del-sistema-%E2%80%90-Sprint-2)
 
 ### Estrategia de pruebas versión 2
-[Doumento de estrategia de pruebas - Sprint 2](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Estrategia-de-Pruebas-%E2%80%90-Sprint-2)
+- [Doumento de estrategia de pruebas - Sprint 2](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Estrategia-de-Pruebas-%E2%80%90-Sprint-2)
 
 ### Micro-optimizaciones
-[Detalle de estrategia de micro optimizaciones](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/MIcro%E2%80%90optimizaciones-realizadas)
+- [Detalle de estrategia de micro optimizaciones](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/MIcro%E2%80%90optimizaciones-realizadas)
 
 ## Sprint III
 
