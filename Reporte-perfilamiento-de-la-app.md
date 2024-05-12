@@ -51,7 +51,7 @@ No hay un consumo significativo de CPU y memoria. Sin embargo, no se espera una 
 <img width="1399" alt="5-memory-table" src="https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/a6b6e784-be50-4172-ba23-22221ce525e7">
 
 Observaciones:
-De nueva se observa un consumo adecuado de memoria en la actividad principal (MainActivity). Sin embargo se observa una asignación adicional cada vez que se realizan las siguientes acciones tanto como de procesamiento (CPU) como de asignación de memoria : Pantalla de de selección de usuario (pasos 1 y 7). Adicional a esto hay una asignación reiterativa de memoria cada vez que se despliega la información en los listados y en los detalles.
+De nuevo se observa un consumo adecuado de memoria en la actividad principal (MainActivity). Sin embargo se observa una asignación adicional cada vez que se realizan las siguientes acciones tanto como de procesamiento (CPU) como de asignación de memoria : Pantalla de de selección de usuario (pasos 1 y 7). Adicional a esto hay una asignación reiterativa de memoria cada vez que se despliega la información en los listados y en los detalles.
 
 Conclusiones y bugs reportados:
 
