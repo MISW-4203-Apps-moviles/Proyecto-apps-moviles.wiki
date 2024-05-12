@@ -1,7 +1,8 @@
 ## Estrategia de Pruebas - Versión 2
 
 **Notas de esta versión**
-Se agrega a la estrategia de pruebas la utilización de Sonar Cloud y pruebas de análisis de código estático
+- Se agrega a la estrategia de pruebas la utilización de Sonar Cloud y pruebas de análisis de código estático.
+- Se agrega a la estrategia de pruebas el análisis del desempeño
 
 
 ### 1. Aplicación bajo pruebas
@@ -30,6 +31,8 @@ Se agrega a la estrategia de pruebas la utilización de Sonar Cloud y pruebas de
 
 - Conducir pruebas automatizadas de análisis de código estático mediante **Sonar Cloud**, e integrar está herramienta al proceso de integración contínua.
 
+- Conducir análisis de desempeño mediante el perfilamiento de la aplicación mediante la herramienta **Profile** de Android Studio
+
 - Conducir pruebas automatizadas E2E para detectar y corregir defectos que puedan afectar la experiencia del usuario en las funcionalidades core definidas anteriormente (1.4), y sus respectivos flujos. Estas pruebas también permitirán garantizar que todas las partes del sistema asociadas a las funcionalidades core funcionen de manera integrada.  
 
 - Implementar generación de datos aleatorios y así validar escenarios con datos inesperados o no predecibles y situaciones de límite, e igualmente integrando estas técnicas con herramientas de automatización que agilicen estos procesos.
@@ -50,13 +53,14 @@ Objetivos:
 **Sprint 2**
 
 
-Pruebas de regresión manual, ejecución de pruebas automatizadas E2E, y configuración e implementación de pruebas de código estático en el pipeline de CICD a través del API de **Sonar Cloud**
+Pruebas de regresión manual, ejecución de pruebas automatizadas E2E, y configuración e implementación de pruebas de código estático en el pipeline de CICD a través del API de **Sonar Cloud**, análisis de desempeño de la aplicación mediante la herramienta Profiler de Android Studio.
 
 Duración: 2 semanas
 
 Objetivos:
 
 - Configuración de Sonar Cloud y generación de pruebas automatizadas de análisis de código estático. De igual manera se implementará Sonar Cloud en github de acuerdo al proceso Gitflow, lo que permitirá detectar errores (vulnerabilidades, coding smells, prácticas de código) una vez se crean los Pull requests hacia la rama Develop.
+- Generación de pruebas de perfilamiento de la aplicación para detectar problemas de rendimiento a nivel de CPU y Memoria (asignación en hilos y componentes).
 - Realizar pruebas de regresión manual sobre las funcionalidades y escenarios asociados a la entrega de los sprint 1 y 2.
 - Implementación y ejecución del framework de pruebas end-to-end (E2E) utilizando Jetpack Compose Testing APIs y JUnit para validar la funcionalidad de la aplicación en los escenarios asociados a las funcionalidades de las historias asociadas al entregable del sprint 2
 
@@ -72,6 +76,8 @@ Objetivos:
 - Realizar pruebas de regresión manual sobre las funcionalidades y escenarios asociados a la entrega de los sprint 1, 2 y 3.
 - Ejecución del framework de pruebas end-to-end (E2E) para validar la funcionalidad de la aplicación en los escenarios asociados a las funcionalidades de las historias asociadas al entregable del sprint 3
 - Ejecutar pruebas utilizando datos aleatorios con kotlin-faker para evaluar el comportamiento y la estabilidad de la aplicación frente a los escenarios de entrada de datos asociados a las historias del sprint.
+- Generación de pruebas automatizadas de análisis de código estático con Sonar Cloud
+- Generación de pruebas de perfilamiento de la aplicación para detectar problemas de rendimiento a nivel de CPU y Memoria (asignación en hilos y componentes).
 
 ***
 
@@ -204,6 +210,7 @@ Presupuesto total = Costo de Recursos Humanos + Otros Gastos
 | **Objetivo** | **Nivel** | **Tipo** | **Técnica** |
 | --- | --- | --- | --- |
 | Conducir pruebas automatizadas de análisis de código estático mediante **Sonar Cloud**, e integrar está herramienta al proceso de integración contínua. | Sistema | No funcionales, Caja blanca, Mixta | APIs de automatización |
+| Conducir análisis de desempeño mediante el perfilamiento de la aplicación mediante la herramienta **Profile** de Android Studio. | Sistema | No funcionales, Caja blanca, Mixta | APIs de automatización |
 | Diseñar y realizar pruebas manuales a través de una documentación de funcionalidades y escenarios que faciliten las pruebas de regresión de los flujos asociados a las funcionalidades core definidas en el punto 1.4. | Sistema | Funcionales, Caja negra, Mixta | Pruebas de regresión manual |
 | Conducir pruebas automatizadas E2E para detectar y corregir defectos que puedan afectar la experiencia del usuario en las funcionalidades core definidas anteriormente (1.4), y sus respectivos flujos. Estas pruebas también permitirán garantizar que todas las partes del sistema asociadas a las funcionalidades core funcionen de manera integrada. | Sistema | Funcionales, Caja negra, mixta | APIs de automatización |
 | Implementar generación de datos aleatorios y así validar escenarios con datos inesperados o no predecibles y situaciones de límite | Sistema | Funcionales, Caja negra, Mixta | APIs de automatización |
@@ -222,13 +229,13 @@ A continuación se lista la distribución de esfuerzo a lo largo de las ocho sem
 Ingenieros Senior (3 y 4): Se enfocarán en la configuración y ejecución de las pruebas E2E asociadas a componentes y escenarios del sprint, pruebas de regresión manual y la documentación de las incidencias encontradas.  
 <br/>Ingenieros Senior (1 y 2): Se enfocarán en la documentación de los escenarios de prueba.
 
-**Sprint 2: Pruebas E2E, pruebas de regresión manual, configuración y ejecución de pruebas de código estático con Sonar Cloud.**
+**Sprint 2: Pruebas E2E, pruebas de regresión manual, configuración y ejecución de pruebas de código estático con Sonar Cloud, Análisis de desempeño mediante el perfilamiento de la aplicación mediante la herramienta **Profile** de Android Studio**
 
 **Duración 2 semanas**
 
 Ingenieros Senior (1 y 2): Se enfocarán en la ejecución de las pruebas E2E asociadas a componentes y escenarios del sprint, pruebas de regresión manual y la documentación de las incidencias encontradas.
 
-Ingenieros Senior (2 y 4): Implementación y configuración de Sonar Cloud
+Ingenieros Senior (2 y 4): Implementación y configuración de Sonar Cloud y ejecución de Perfilamiento de la aplicación para pruebas de rendimiento anivel de CPU y Memoria.
 
 **Sprint 3: Pruebas E2E incluyendo estrategias de Datos Aleatorios con kotlin-faker, y pruebas de regresión manual.**
 
