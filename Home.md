@@ -76,7 +76,7 @@ inconveniente de ser necesario
 [Ir al tablero de las actividades](https://github.com/orgs/MISW-4203-Apps-moviles/projects/1)
 
 ### Diseño arquitectónico del sistema
-[Documento del diseño arquitectónico](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Dise%C3%B1o-arquitect%C3%B3nico-del-sistema)
+[Documento del diseño arquitectónico - Sprint 1](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Dise%C3%B1o-arquitect%C3%B3nico-del-sistema-%E2%80%90-Sprint-1)
 ### Estrategia de pruebas
 [Doumento de estrategia de pruebas](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Estrategia-de-Pruebas)
 
