@@ -17,17 +17,11 @@ Y de igual manera el mismo PR nos permite visualizar en el pipeline de integraci
 
 Para los nuevos PRs revisamos la consola de Sonar Cloud y anticipamos posibles errores que puedan encontrarse:
 
+<img width="1363" alt="Screenshot 2024-05-12 at 12 52 09 PM" src="https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/00e625c4-865d-4132-b389-c3af483f86c5">
+
 <img width="1341" alt="Featurehu03 #102" src="https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/8edb6231-be14-449c-a8bc-f2f865f3577c">
 
 
-
-
-
-
-
-
-
-<img width="1363" alt="Screenshot 2024-05-12 at 12 52 09 PM" src="https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/00e625c4-865d-4132-b389-c3af483f86c5">
 
 
 
