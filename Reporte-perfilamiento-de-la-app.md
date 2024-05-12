@@ -33,19 +33,19 @@ Las siguientes gráficas muestran los resultados realizados por la herramienta P
 
 1. Consumo de CPU y memoria
 <img width="1124" alt="1" src="https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/b88c3534-2d79-4ef1-8659-17c1e195f2cf">
-
+<br><br>
 Observaciones:
 No hay un consumo significativo de CPU y memoria. Sin embargo, no se espera una asignación de memoria inicial de 128MB, se procede a revisar otras gráficas para detectar la posible causa.
-
+<br><br>
 2. Asignaciones de memoria
 <img width="927" alt="4-memory" src="https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/733ec4ef-4360-432c-8e82-97881e728e42">
-
+<br><br>
 3. Consumo de CPU y threads (%)
 <img width="1111" alt="3-threads" src="https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/ce5d5f78-f144-48b9-844b-49e33a7954e9">
-
+<br><br>
 4. Asignación de memoria por componente 
 <img width="1404" alt="5-memory-allocation" src="https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/e9d52712-eb46-4567-b5fc-856f69d39b0d">
-
+<br><br>
 
 Observaciones:
 De nueva se observa un consumo adecuado de memoria en la actividad principal (MainActivity). Sin embargo se observa una asignación adicional cada vez que se realizan las siguientes acciones tanto como de procesamiento (CPU) como de asignación de memoria : Pantalla de de selección de usuario (pasos 1 y 7). Adicional a esto hay una asignación reiterativa de memoria cada vez que se despliega la información en los listados y en los detalles.
