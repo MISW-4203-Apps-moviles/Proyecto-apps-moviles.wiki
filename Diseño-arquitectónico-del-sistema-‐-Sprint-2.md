@@ -1,5 +1,5 @@
 ## App Mobile - Diagrama de clases - vista funcional
-
+(para ver con mejor detalle, click derecho > abrir en un nuevo tab, y luego click en la imagen)
 ![vinilos - class diagram S2 vpd](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/a386e860-e3e7-444d-90ea-19fb693fc32d)
 
 
