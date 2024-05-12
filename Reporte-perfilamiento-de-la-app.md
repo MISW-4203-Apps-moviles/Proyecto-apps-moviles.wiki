@@ -58,4 +58,6 @@ Conclusiones y bugs reportados:
 1. La aplicación no tiene problemas importantes, ya que antes de las pruebas ya se venía haciendo uso de corutinas que permite separar los hilos de ejecución tanto en los viewmodels (viewModelScope.launch) y funciones suspendcomo parte de la libreria Retrofit (i.e suspend fun getAlbums(): List<Album>)
 
 2. Se detecta un consumo adicional tanto de procesamiento como de consumo de memoria en la pantalla de selección de usuario. El problema no está ubicado necesariamente en el hilo para el render (GUI) ademas de verificar que no existen assets grandes (i.e imagenes), pero si se detecta que está en código (code). Se revisan los assets de código y se determina que existe código SVG demasiado granular para el logo, impactando principalmente en el procesamiento y la asignacion en memoria adicional de todos sus nodos SVG relacionados.
-Se abre un ticket con el fin de optimizar el svg
+Se abre un ticket con el fin de optimizar el svg.
+
+[Ir a la incidencia](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/issues/109)
