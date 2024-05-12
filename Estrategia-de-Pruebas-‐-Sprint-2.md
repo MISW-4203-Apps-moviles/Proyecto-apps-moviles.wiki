@@ -50,7 +50,7 @@ Objetivos:
 **Sprint 2**
 
 
-Pruebas de regresión manual, ejecución de pruebas automatizadas E2E, y configuración e implementación de pruebas de código estático en el pipeline de CICD
+Pruebas de regresión manual, ejecución de pruebas automatizadas E2E, y configuración e implementación de pruebas de código estático en el pipeline de CICD a través del API de **Sonar Cloud**
 
 Duración: 2 semanas
 
