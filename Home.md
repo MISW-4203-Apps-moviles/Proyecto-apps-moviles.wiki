@@ -111,6 +111,9 @@ inconveniente de ser necesario
 ### Micro-optimizaciones
 - [Detalle de estrategia de micro optimizaciones](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/MIcro%E2%80%90optimizaciones-realizadas)
 
+### Reporte perfilamiento de la app
+- [Documento reporte de perfilamiento](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Reporte-perfilamiento-de-la-app)
+
 ## Sprint III
 
 
