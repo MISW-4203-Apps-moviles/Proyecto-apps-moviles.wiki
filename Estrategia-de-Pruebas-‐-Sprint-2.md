@@ -8,7 +8,7 @@ Se agrega a la estrategia de pruebas la utilización de Sonar Cloud y pruebas de
 
 **1.1.** **Nombre Aplicación:** Vinilos
 
-**1.2.** **Versión:** 1.0
+**1.2.** **Versión:** 2.0
 
 **1.3.** **Descripción:** Vinilos es una aplicación móvil Android que permite visualizar y gestionar contenido asociado a coleccionistas de música.
 
