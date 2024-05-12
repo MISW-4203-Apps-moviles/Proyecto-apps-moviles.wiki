@@ -12,6 +12,13 @@ Para la realización del siguiente reporte se utilizó la herramienta Profiler d
 API 32 - Tiramisu - Motorola Droid Maxx
 API 31 - Snow Cone - Samsung Galaxy S7
 
+### Ejecución del Perfilamiento
+
+Las siguientes gráficas muestran los resultados realizados por la herramienta Profiler. En la ejecución del perfilamiento se navegaron todas las pantallas en el siguiente orden:
+
+
+|--|--|--|
+Pantalla | Funcionalidad
 
 
 
