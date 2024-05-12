@@ -222,13 +222,13 @@ A continuación se lista la distribución de esfuerzo a lo largo de las ocho sem
 Ingenieros Senior (3 y 4): Se enfocarán en la configuración y ejecución de las pruebas E2E asociadas a componentes y escenarios del sprint, pruebas de regresión manual y la documentación de las incidencias encontradas.  
 <br/>Ingenieros Senior (1 y 2): Se enfocarán en la documentación de los escenarios de prueba.
 
-**Sprint 2: Pruebas E2E incluyendo estrategias de Datos Aleatorios con kotlin-faker, y pruebas de regresión manual.**
+**Sprint 2: Pruebas E2E, pruebas de regresión manual, configuración y ejecución de pruebas de código estático con Sonar Cloud.**
 
 **Duración 2 semanas**
 
 Ingenieros Senior (1 y 2): Se enfocarán en la ejecución de las pruebas E2E asociadas a componentes y escenarios del sprint, pruebas de regresión manual y la documentación de las incidencias encontradas.
 
-Ingenieros Senior (2 y 4): Implementación y configuración de kotlin-faker
+Ingenieros Senior (2 y 4): Implementación y configuración de Sonar Cloud
 
 **Sprint 3: Pruebas E2E incluyendo estrategias de Datos Aleatorios con kotlin-faker, y pruebas de regresión manual.**
 
