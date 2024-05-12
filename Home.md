@@ -102,6 +102,8 @@ inconveniente de ser necesario
 
 ![BDN](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142272766/76dec959-6157-45fb-abca-a61023eb97cc)
 
+### Diseño arquitectónico del sistema - Sprint 2
+- [Documento del diseño arquitectónico - Sprint 2](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Dise%C3%B1o-arquitect%C3%B3nico-del-sistema-%E2%80%90-Sprint-2)
 
 ## Sprint III
 
