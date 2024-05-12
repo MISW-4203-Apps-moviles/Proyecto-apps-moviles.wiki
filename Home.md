@@ -78,7 +78,7 @@ inconveniente de ser necesario
 ### Diseño arquitectónico del sistema
 [Documento del diseño arquitectónico - Sprint 1](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Dise%C3%B1o-arquitect%C3%B3nico-del-sistema-%E2%80%90-Sprint-1)
 ### Estrategia de pruebas
-[Doumento de estrategia de pruebas](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Estrategia-de-Pruebas)
+[Doumento de estrategia de pruebas - Sprint 1](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Estrategia-de-Pruebas-%E2%80%90-Sprint-1)
 
 [Inventario - resultados de pruebas de regresión manual - Sprint 1](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Inventario-Resultado-de-pruebas-de-regresi%C3%B3n-manual-%E2%80%90-Sprint-1)
 
@@ -104,6 +104,9 @@ inconveniente de ser necesario
 
 ### Diseño arquitectónico del sistema - Sprint 2
 - [Documento del diseño arquitectónico - Sprint 2](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Dise%C3%B1o-arquitect%C3%B3nico-del-sistema-%E2%80%90-Sprint-2)
+
+### Estrategia de pruebas
+[Doumento de estrategia de pruebas - Sprint 2](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Estrategia-de-Pruebas-%E2%80%90-Sprint-2)
 
 ## Sprint III
 
