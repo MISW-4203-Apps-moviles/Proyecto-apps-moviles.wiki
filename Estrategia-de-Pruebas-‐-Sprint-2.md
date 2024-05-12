@@ -1,7 +1,7 @@
 ## Estrategia de Pruebas - Versión 2
 
 **Notas de esta versión**
-Se agrega a la estrategia de pruebas la utilización de Sonar Cloud
+Se agrega a la estrategia de pruebas la utilización de Sonar Cloud y pruebas de análisis de código estático
 
 
 ### 1. Aplicación bajo pruebas
