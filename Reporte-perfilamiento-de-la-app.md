@@ -17,8 +17,13 @@ API 31 - Snow Cone - Samsung Galaxy S7
 Las siguientes gráficas muestran los resultados realizados por la herramienta Profiler. En la ejecución del perfilamiento se navegaron todas las pantallas en el siguiente orden:
 
 
-|--|--|--|
-Pantalla | Funcionalidad
-
-
-
+| Pantalla | Funcionalidad |
+| --- | --- |
+| Selección de tipo de usuario | Se inicia la app, se despliega el layout y se hace click en el botòn "visitante"  |
+| Listado de álbumes | Se hace scroll via swipe gesture, se seleccciona el último álbum |
+| Detalle de álbum | Se presiona el botón coleccionistas en la navegación principal |
+| Listado de coleccionistas | Se presiona el botón Artistas en la navegación principal  |
+| Listado de artistas | Se selecciona el primer artista del listado  |
+| Detalle de artista | Se visualiza el contenido, se presiona el botón regresar dos veces |
+| Selección de tipo de usuario | Se inicia la app, se despliega el layout y se hace click en el botòn "visitante"  |
+| Listado de álbumes | Se hace scroll via swipe gesture, se seleccciona el último álbum |
