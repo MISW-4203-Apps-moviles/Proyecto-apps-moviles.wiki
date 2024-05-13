@@ -114,7 +114,7 @@ inconveniente de ser necesario
 ### Reporte perfilamiento de la app
 - [Documento reporte de perfilamiento](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Reporte-perfilamiento-de-la-app)
 
-### Release 2
+### Release 2 (APK)
 - [Ir al release del APK para el Sprint 2](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/releases/tag/release-1.0.0-alpha.2)
 ## Sprint III
 
