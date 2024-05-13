@@ -10,7 +10,7 @@ Ambiente de pruebas | Todas las pruebas se corren en lo siguientes dispositivos:
 
 ID | Fecha | Tester | Funcionalidad | Requerimiento | Tipo de escenario | Nombre del escenario | API Dispositivo | Incidencia ID | Resultado 
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
-QA1 |  11/05/24 | @oa.garcia2   |  Navegación al detalle de un álbum  | Funcional | Positivo | Navegación satisfactoria al  detalle de un álbum al hacer click sobre el ítem en el listado de álbumes |  API 21 , 24,26| N/A | Exitoso 
+QA1 |  11/05/24 | @oa.garcia2   |  Navegación al detalle de un álbum  | Funcional | Positivo | Navegación satisfactoria al  detalle de un álbum al hacer click sobre el ítem en el listado de álbumes |  API 21 , 24,26| [114](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/issues/114) | Bug 
 QA2 |  11/05/24 | @oa.garcia2   |  Visualización detalle de un álbum - texto  | Funcional | Positivo | Visualización correcta de los detalles del álbum (título, descripción, nombre del artista, año de lanzamiento)  |  API 21 , 24,26 | N/A | Exitoso 
 QA4 |  11/05/24 | @pbohorqueza   |  Visualización detalle de un álbum - cambio de orientación | Funcional | Positivo | Visualización correcta de la portada del álbum en la vista de detalle en orientación horizontal  |  API 21 , 24,26 | N/A | Exitoso 
 QA5 |  11/05/24 | @pbohorqueza   |  Navegación en página de detalle de un álbum  | Funcional | Positivo | Navegación vertical de la vista de detalle del álbum  |  API 21 , 24,26 | N/A | Exitoso 
