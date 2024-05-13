@@ -119,3 +119,5 @@ inconveniente de ser necesario
 ## Sprint III
 
 
+### Inventarios de pruebas
+- [Inventario de pruebas Manuales Sprint 2]()
