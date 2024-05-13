@@ -24,4 +24,5 @@ QA11 | 28/04/24  | @nipoanz | Listado de Álbumes con wifi | Funcional | Posit
 QA12 | 28/04/24  | @nipoanz | Listado de Álbumes con datos móviles | Funcional | Positivo  | Visualización correcta del listado de álbumes con datos móviles | API 21 - API 24 - API 25 | N/A |  Exitoso 
 QA13 | 28/04/24  | @nipoanz | Listado de Álbumes sin conexión  | Funcional | Negativo | Visualización incorrecta del listado de álbumes cuando no hay conexión wifi | API 21 - API 24 - API 25 | N/A |  Exitoso 
 QA14 | 28/04/24  | @nipoanz | Listado de Álbumes con pantalla en horizontal | Funcional | Positivo | Visualización correcta del listado de los álbumes cuando el teléfono está en posición horizontal | API 21 - API 24 - API 25 | N/A |  Exitoso 
+QA15 | 12/05/24  | @andres-garcia| Listado de Coleccionistas| Funcional | Positivo | Visualización correcta del listado de coleccionistas | API 21 - API 24 - API 25 | N/A |  Exitoso 
 
