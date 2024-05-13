@@ -9,8 +9,9 @@ Para la realización del siguiente reporte se utilizó la herramienta Profiler d
 -Threads/Corrutinas y asignación de CPU
 
 ### APIs/ Dispositivos utilizados:
-API 32 - Tiramisu - Motorola Droid Maxx
-API 31 - Snow Cone - Samsung Galaxy S7
+- API 32 - Tiramisu - Motorola Droid Maxx
+- API 31 - Snow Cone - Samsung Galaxy S7
+- API 30 - Red Velvet Cake - Emulador
 
 ### Ejecución del Perfilamiento
 
