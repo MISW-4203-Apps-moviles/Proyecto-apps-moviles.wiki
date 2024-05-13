@@ -8,7 +8,8 @@ Una vez se configura la herramienta y se hace un primer scan, solo se detectan e
 <img width="1687" alt="Screenshot 2024-05-12 at 12 50 51 PM" src="https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/31166a82-145e-4ad6-b47e-aa49d424ecee">
 
 De acuerdo a esto, se priorizan y asignan las micro-optimizaciones y se crean PRs para realizar estas tareas:
-https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/pull/104
+- https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/pull/104
+- https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/pull/111
 <br>
 <br>
 Y de igual manera el mismo PR nos permite visualizar en el pipeline de integración contínua, que se han limpiado estos issues encontrados por **Sonar Cloud**
