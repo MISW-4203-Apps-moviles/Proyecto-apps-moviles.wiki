@@ -118,7 +118,7 @@ inconveniente de ser necesario
 - [Ir al release del APK para el Sprint 2](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/releases/tag/release-1.0.0-alpha.2)
 ## Sprint III
 
-##Reuniones semanales
+## Reuniones semanales
 
 - [Video de reunión semana 7](https://youtu.be/RVnHqw8zzqo)
 
