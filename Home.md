@@ -118,6 +118,9 @@ inconveniente de ser necesario
 - [Ir al release del APK para el Sprint 2](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/releases/tag/release-1.0.0-alpha.2)
 ## Sprint III
 
+##Reuniones semanales
+
+- [Video de reunión semana 7](https://youtu.be/RVnHqw8zzqo)
 
 ### Inventarios de pruebas
 - [Inventario de pruebas de regresión Manual Sprint 2](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Inventario-%E2%80%90-resultados-de-pruebas-de-regresi%C3%B3n-manual-%E2%80%90-Sprint-2)
