@@ -89,7 +89,7 @@ inconveniente de ser necesario
 - [Video de reunión - Semana 3](https://youtu.be/KwdHn0vYANU)
 - [Video de reunión - Semana 4](https://youtu.be/tL5DgopZG-g)
 
-## Sprint II
+# Sprint II
 
 ### Reuniones semanales
 
@@ -119,7 +119,7 @@ inconveniente de ser necesario
 
 ### Release 2 (APK)
 - [Ir al release del APK para el Sprint 2](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/releases/tag/release-1.0.0-alpha.2)
-## Sprint III
+# Sprint III
 
 ## Reuniones semanales
 
