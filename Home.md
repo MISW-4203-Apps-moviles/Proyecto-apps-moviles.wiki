@@ -67,7 +67,7 @@ inconveniente de ser necesario
 
 [Link al prototipo](https://www.figma.com/proto/jYhvBpFj6xsXLftn6xjk5s/MISO---Mobile?page-id=54519%3A24506&type=design&node-id=56896-41447&viewport=1394%2C1205%2C0.22&t=yIbj6xSs60XLlHpu-1&scaling=contain&starting-point-node-id=56896%3A41447&show-proto-sidebar=1&mode=design)
 
-# Sprint I (semanas 2 y 3)
+# Sprint I (semanas 3 y 4)
 
 ### Retrospectiva - Inception
 [Link a la retrospectiva en Miro](https://miro.com/app/board/uXjVKTr3YME=/?share_link_id=814387746139)
@@ -89,7 +89,7 @@ inconveniente de ser necesario
 - [Video de reunión - Semana 3](https://youtu.be/KwdHn0vYANU)
 - [Video de reunión - Semana 4](https://youtu.be/tL5DgopZG-g)
 
-# Sprint II
+# Sprint II (semanas 5 y 6)
 
 ### Reuniones semanales
 
@@ -119,7 +119,8 @@ inconveniente de ser necesario
 
 ### Release 2 (APK)
 - [Ir al release del APK para el Sprint 2](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/releases/tag/release-1.0.0-alpha.2)
-# Sprint III
+
+# Sprint III (semanas 7 y 8)
 
 ## Reuniones semanales
 
