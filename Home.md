@@ -123,8 +123,10 @@ inconveniente de ser necesario
 # Sprint III (semanas 7 y 8)
 
 ## Reuniones semanales
-
 - [Video de reunión semana 7](https://youtu.be/RVnHqw8zzqo)
+
+### Retrospectiva Sprint II
+- [Link a la restrospectiva en Miro](https://miro.com/app/board/uXjVKFpb24U=/)
 
 ### Pruebas de reconocimiento
 - [Análisis de pruebas de reconocimiento Sprint 3](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Pruebas-de-reconocimiento)
