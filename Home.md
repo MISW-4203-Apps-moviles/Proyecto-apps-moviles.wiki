@@ -114,6 +114,9 @@ inconveniente de ser necesario
 ### Reporte perfilamiento de la app
 - [Documento reporte de perfilamiento](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Reporte-perfilamiento-de-la-app)
 
+### Inventarios de pruebas
+- [Inventario de pruebas de regresión Manual Sprint 2](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Inventario-%E2%80%90-resultados-de-pruebas-de-regresi%C3%B3n-manual-%E2%80%90-Sprint-2)
+
 ### Release 2 (APK)
 - [Ir al release del APK para el Sprint 2](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/releases/tag/release-1.0.0-alpha.2)
 ## Sprint III
@@ -124,6 +127,3 @@ inconveniente de ser necesario
 
 ### Pruebas de reconocimiento
 - [Análisis de pruebas de reconocimiento Sprint 3](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Pruebas-de-reconocimiento)
-
-### Inventarios de pruebas
-- [Inventario de pruebas de regresión Manual Sprint 2](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Inventario-%E2%80%90-resultados-de-pruebas-de-regresi%C3%B3n-manual-%E2%80%90-Sprint-2)
