@@ -1,6 +1,6 @@
 Llevar a cabo pruebas de reconocimiento es crucial para garantizar el buen desempeño y calidad de las aplicaciones móviles. En este ámbito, Monkey es una herramienta que genera eventos aleatorios simulando el uso de un usuario real, lo que permite evaluar la estabilidad de la aplicación. Por otra parte, Firebase Test Lab es una plataforma de Google que posibilita ejecutar pruebas automatizadas en diversos dispositivos y configuraciones, verificando que la aplicación funcione correctamente en diferentes entornos. La combinación de Monkey y Firebase Test Lab permite a los desarrolladores identificar y solucionar errores de manera más eficaz, fortaleciendo la robustez de la aplicación y mejorando la experiencia del usuario.
 Monkeys
-Las pruebas con Monkeys fueron realizadas tres iteraciones con diferentes equipos a través de la herramienta ADB. Para todas las iteraciones, se realizaron un total de 100,000 eventos a través del comando adb shell monkey -p com.miso.vinilos -v -v 100000
+Las pruebas con Monkeys fueron realizadas tres iteraciones con diferentes equipos a través de la herramienta ADB. Para todas las iteraciones, se realizaron un total de 100,000 eventos a través del comando `adb shell monkey -p com.miso.vinilos -v -v 100000`
 
 También, los porcentajes de eventos fueron modificados por cada iteración, tratando de encontrar posibles errores o series de eventos que puedan afectar la aplicación.
 
