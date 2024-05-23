@@ -131,3 +131,6 @@ inconveniente de ser necesario
 
 ### Pruebas de reconocimiento
 - [Análisis de pruebas de reconocimiento Sprint 3](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Pruebas-de-reconocimiento)
+
+### Inventarios de pruebas
+- [Inventario de pruebas de regresión Manual Sprint 3](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Inventario-%E2%80%90-resultados-de-pruebas-de-regresi%C3%B3n-manual-%E2%80%90-Sprint-3)
