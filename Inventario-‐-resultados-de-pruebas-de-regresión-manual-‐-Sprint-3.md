@@ -8,8 +8,12 @@ Ambiente de pruebas | Todas las pruebas se corren en lo siguientes dispositivos:
 
 ### Escenarios de pruebas ejecutados
 
-Fecha | Tester | Funcionalidad | Requerimiento | Tipo de escenario | Nombre del escenario | API Dispositivo | Incidencia ID | Resultado 
--- | -- | -- | -- | -- | -- | -- | -- | -- |
-23/05/24 | @pbohorqueza   |  Funcionalidad para crear un álbum disponible | Funcional | Positivo | Se muestra el botón para creación de álbumes desde el listado de álbumes  |  API 21 , 24,26 | N/A | Exitoso 
-
+Id | Fecha | Tester | Funcionalidad | Requerimiento | Tipo de escenario | Nombre del escenario | API Dispositivo | Incidencia ID | Resultado | Video
+-- |-- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+Q01 | 23/05/24 | @pbohorqueza   |  Funcionalidad para crear un álbum disponible | Funcional | Positivo | Se muestra el botón para creación de álbumes desde el listado de álbumes  |  API 21 , 24,26 | N/A | Exitoso 
+Q02 | 24/05/24 | @nipoanz | Detalle Coleccionista como visitante | Funcional | Positivo | Se muestra la información detallada de un coleccionista | API 21 - 24 - 26 | N/A | Exitoso | [Link-video](https://drive.google.com/drive/folders/1pSqqZQK1_QhGM9xL3pifiwq_1f-pOQ5F?usp=sharing)
+Q03 | 24/05/24 | @nipoanz | Detalle Coleccionista como Coleccionista | Funcional | Positivo | Se muestra la información detallada de un coleccionista | API 21 - 24 - 26 | N/A | Exitoso | [Link-video](https://drive.google.com/drive/folders/1pSqqZQK1_QhGM9xL3pifiwq_1f-pOQ5F?usp=sharing)
+Q04 | 24/05/24 | @nipoanz | Ver detalle de coleccionista sin conexión a internet | Funcional | Negativo | Se muestra la información detallada de un coleccionista | API 21 - 24 - 26 | N/A | Exitoso | [Link-video](https://drive.google.com/drive/folders/1pSqqZQK1_QhGM9xL3pifiwq_1f-pOQ5F?usp=sharing)
+Q05 | 24/05/24 | @nipoanz | Ver detalle de coleccionista con conexión a datos móviles | Funcional | Positivo | Se muestra la información detallada de un coleccionista | API 21 - 24 - 26 | N/A | Exitoso | [Link-video](https://drive.google.com/drive/folders/1pSqqZQK1_QhGM9xL3pifiwq_1f-pOQ5F?usp=sharing)
+Q06 | 24/05/24 | @nipoanz | Ver detalle de coleccionista con pantalla horizontal | Funcional | Positivo | Se muestra la información detallada de un coleccionista | API 21 - 24 - 26 | N/A | Exitoso | [Link-video](https://drive.google.com/drive/folders/1pSqqZQK1_QhGM9xL3pifiwq_1f-pOQ5F?usp=sharing)
 
