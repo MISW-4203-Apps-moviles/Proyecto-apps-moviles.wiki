@@ -131,6 +131,10 @@ inconveniente de ser necesario
 ### Micro-optimizaciones - Sprint III
 - [Detalle de estrategia y ajustes a nivel de micro optimizaciones](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Micro%E2%80%90optimizaciones-realizadas-%E2%80%90-Sprint-III)
 
+### Reporte perfilamiento de la app - sprint III
+- [Documento reporte de perfilamiento](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Reporte-perfilamiento-de-la-app-sprint-III)
+
+
 ### Reuniones semanales
 - [Video de reunión semana 7](https://youtu.be/RVnHqw8zzqo)
 - [Video de reunión semana 8](https://youtu.be/4o_TUKSQOOs)
