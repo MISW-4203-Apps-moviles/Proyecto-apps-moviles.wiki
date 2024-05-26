@@ -128,6 +128,9 @@ inconveniente de ser necesario
 ### Estrategia de pruebas versión 3
 - [Doumento de estrategia de pruebas - Sprint 3](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Estrategia-de-Pruebas-%E2%80%90-Sprint-3)
 
+### Micro-optimizaciones - Sprint III
+- [Detalle de estrategia y ajustes a nivel de micro optimizaciones](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Micro%E2%80%90optimizaciones-realizadas-%E2%80%90-Sprint-III)
+
 ### Reuniones semanales
 - [Video de reunión semana 7](https://youtu.be/RVnHqw8zzqo)
 - [Video de reunión semana 8](https://youtu.be/4o_TUKSQOOs)
