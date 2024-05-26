@@ -122,6 +122,9 @@ inconveniente de ser necesario
 
 # Sprint III (semanas 7 y 8)
 
+### Diseño arquitectónico del sistema - Sprint 3
+- [Documento del diseño arquitectónico - Sprint 3](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Dise%C3%B1o-arquitect%C3%B3nico-del-sistema-%E2%80%90-Sprint-3)
+
 ## Reuniones semanales
 - [Video de reunión semana 7](https://youtu.be/RVnHqw8zzqo)
 - [Video de reunión semana 8](https://youtu.be/4o_TUKSQOOs)
@@ -134,3 +137,6 @@ inconveniente de ser necesario
 
 ### Inventarios de pruebas
 - [Inventario de pruebas de regresión Manual Sprint 3](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Inventario-%E2%80%90-resultados-de-pruebas-de-regresi%C3%B3n-manual-%E2%80%90-Sprint-3)
+
+
+
