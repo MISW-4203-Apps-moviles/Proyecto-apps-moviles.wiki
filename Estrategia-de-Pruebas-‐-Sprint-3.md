@@ -34,9 +34,9 @@
 
 - Conducir pruebas automatizadas E2E para detectar y corregir defectos que puedan afectar la experiencia del usuario en las funcionalidades core definidas anteriormente (1.4), y sus respectivos flujos. Estas pruebas también permitirán garantizar que todas las partes del sistema asociadas a las funcionalidades core funcionen de manera integrada.  
 
-- Implementar generación de datos aleatorios y así validar escenarios con datos inesperados o no predecibles y situaciones de límite, e igualmente integrando estas técnicas con herramientas de automatización que agilicen estos procesos.
+- Implementar generación de datos aleatorios y así validar escenarios con datos inesperados o no predecibles, e igualmente integrando estas técnicas con herramientas de automatización que agilicen estos procesos.
 
-- Correr pruebas de accesibilidad que permitan tener un producto que sea usable por diferentes usuarios con discapacidades, y así mismo mejorar las mejores prácticas igualmente asociadas a accessibilidad en Jetpack Compose.
+- Correr pruebas de accesibilidad que permitan tener un producto que sea usable por diferentes usuarios con discapacidades (**Accessibility Scanner**), y así mismo mejorar las mejores prácticas igualmente asociadas a accessibilidad en Jetpack Compose.
 
 **2.2. Duración de la iteración de pruebas**
 
