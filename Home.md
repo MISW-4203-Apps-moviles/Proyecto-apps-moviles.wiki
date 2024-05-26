@@ -122,6 +122,9 @@ inconveniente de ser necesario
 
 # Sprint III (semanas 7 y 8)
 
+### Release APK - sprint III
+- [Documento del diseño arquitectónico - Sprint 3](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/releases/tag/release-1.0.0-alpha.3)
+
 ### Diseño arquitectónico del sistema - Sprint 3
 - [Documento del diseño arquitectónico - Sprint 3](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Dise%C3%B1o-arquitect%C3%B3nico-del-sistema-%E2%80%90-Sprint-3)
 
