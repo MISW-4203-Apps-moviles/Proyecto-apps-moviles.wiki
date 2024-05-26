@@ -158,3 +158,5 @@ Para las pruebas de accesibilidad de la aplicación se utilizó la herramienta '
 
 [Link al video](https://youtu.be/43PTFRJAqOk)
 
+### Reporte pruebas E2E
+[Documento de ejecución y reporte de pruebas](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Reporte-de-resultados-pruebas-E2E-%E2%80%90-sprint-III)
