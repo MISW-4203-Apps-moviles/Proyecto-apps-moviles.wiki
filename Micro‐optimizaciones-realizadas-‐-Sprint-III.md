@@ -13,8 +13,11 @@ Se detectan errores dentro de la categoría de mantenibilidad, asociado sobretod
 
 
 De acuerdo a esto, se priorizan y asignan las micro-optimizaciones y se crean PRs para realizar estas tareas:
-- https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/pull/104
-- https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/pull/111
+- https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/pull/129
+
+
+
+<img width="916" alt="Screenshot 2024-05-26 at 12 21 43 PM" src="https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142249468/dd3a6e8b-786d-4166-b020-fa9bc8de13f8">
 
 
 
