@@ -148,5 +148,8 @@ inconveniente de ser necesario
 ### Inventarios de pruebas
 - [Inventario de pruebas de regresión Manual Sprint 3](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Inventario-%E2%80%90-resultados-de-pruebas-de-regresi%C3%B3n-manual-%E2%80%90-Sprint-3)
 
+### Pruebas de accesibilidad
+Para las pruebas de accesibilidad de la aplicación se utilizó la herramienta 'Accessibility Scanner' propia de Google. Para realizar la prueba se contó con un dispositivo Pixel 3a API 33 con Google Play Store configurada por defecto, se descargó la aplicación mencionada y luego se ejecutó la app Vinilos para generar el reporte de accesibilidad. Los resultados muestran en general dos sugerencias recurrentes: ajustar descripción de contenido repetido y agregar descripciones a texto en el detalle de las pantallas faltantes. En el siguiente video se puede evidenciar la ejecución de la prueba:
 
+[Link al video](https://youtu.be/43PTFRJAqOk)
 
