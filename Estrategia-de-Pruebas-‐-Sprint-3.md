@@ -79,7 +79,7 @@ Objetivos:
 - Ejecutar pruebas utilizando datos aleatorios con kotlin-faker para evaluar el comportamiento y la estabilidad de la aplicación frente a los escenarios de entrada de datos asociados a las historias del sprint.
 - Generación de pruebas automatizadas de análisis de código estático con Sonar Cloud
 - Generación de pruebas de perfilamiento de la aplicación para detectar problemas de rendimiento a nivel de CPU y Memoria (asignación en hilos y componentes).
-- Correr pruebas de accesibilidad con la herramienta Accesibility Scanner y de igual manera revisar e implementar las mejores prácticas recomendadas para Jetpack Compose como el uso de atributos contentDescription y agregarlos al archivo strings.xml para su reuso.
+- Correr pruebas de **accesibilidad** con la herramienta Accesibility Scanner y de igual manera revisar e implementar las mejores prácticas recomendadas para Jetpack Compose como el uso de atributos contentDescription y agregarlos al archivo strings.xml para su reuso.
 
 ***
 
