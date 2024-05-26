@@ -129,7 +129,7 @@ inconveniente de ser necesario
 - [Video de reunión semana 7](https://youtu.be/RVnHqw8zzqo)
 - [Video de reunión semana 8](https://youtu.be/4o_TUKSQOOs)
 
-### Retrospectiva Sprint II
+### Retrospectiva Sprint III
 - [Link a la restrospectiva en Miro](https://miro.com/app/board/uXjVKFpb24U=/)
 
 ### Pruebas de reconocimiento
