@@ -2,6 +2,7 @@
 
 **Notas de esta versión**
 - Se agrega estrategía de pruebas de accesibilidad
+- Se agrega estrategia de pruebas de pruebas de reconocimiento (aleatorias y de exploración sistemática)
 
 
 ### 1. Aplicación bajo pruebas
@@ -38,6 +39,8 @@
 
 - Correr pruebas de accesibilidad que permitan tener un producto que sea usable por diferentes usuarios con discapacidades (**Accessibility Scanner**), y así mismo mejorar las mejores prácticas igualmente asociadas a accessibilidad en Jetpack Compose.
 
+- Correr pruebas de pruebas de reconocimiento (aleatorias y de exploración sistemática), con las herramientas Monkey y Firebase
+
 **2.2. Duración de la iteración de pruebas**
 
 **Sprint 1**
@@ -68,7 +71,7 @@ Objetivos:
 
 **Sprint 3**
 
-Pruebas de regresión manual, ejecución de pruebas automatizadas E2E, y pruebas E2E incluyendo estrategias de Datos Aleatorios con kotlin-faker, pruebas de accesibilidad.
+Pruebas de regresión manual, ejecución de pruebas automatizadas E2E, y pruebas E2E incluyendo estrategias de Datos Aleatorios con kotlin-faker, pruebas de accesibilidad, y pruebas de reconocimiento.
 
 Duración: 2 semanas
 
@@ -80,6 +83,7 @@ Objetivos:
 - Generación de pruebas automatizadas de análisis de código estático con Sonar Cloud
 - Generación de pruebas de perfilamiento de la aplicación para detectar problemas de rendimiento a nivel de CPU y Memoria (asignación en hilos y componentes).
 - Correr pruebas de **accesibilidad** con la herramienta Accesibility Scanner y de igual manera revisar e implementar las mejores prácticas recomendadas para Jetpack Compose como el uso de atributos contentDescription y agregarlos al archivo strings.xml para su reuso.
+- Correr pruebas de reconocimiento (aleatorias y de exploración sistemática), con las herramientas Monkey y Firebase
 
 ***
 
@@ -218,6 +222,7 @@ Presupuesto total = Costo de Recursos Humanos + Otros Gastos
 | Implementar generación de datos aleatorios con faker-kotlin y así validar escenarios con datos inesperados o no predecibles y situaciones de límite | Sistema | Funcionales, Caja negra, Mixta | APIs de automatización |
 | Correr pruebas de accesibilidad con Accesibility Scanner que permitan tener un producto que sea usable por diferentes usuarios con discapacidades | Sistema | No Funcionales, Caja negra, Mixta | APIs de automatización |
 | Revisión de código para asegurar las las prácticas de accesibilidad estén implementadas en Jetpack Compose | Sistema | No Funcionales, Caja blanca, Mixta | Análisis de código estático de forma manual |
+| Correr pruebas de reconocimiento (aleatorias y de exploración sistemática) | Sistema | Funcionales, Caja blanca, Mixta | APIs de automatización |
 
 ***
 
@@ -245,4 +250,4 @@ Ingenieros Senior (2 y 4): Implementación y configuración de Sonar Cloud y eje
 
 Ingenieros Senior (1 y 2): Se enfocarán en la ejecución de las pruebas E2E asociadas a componentes y escenarios del sprint, pruebas de regresión manual, y la documentación de las incidencias encontradas.
 
-Ingenieros Senior (2 y 4): Perfilamiento de la aplicación para pruebas de rendimiento anivel de CPU y Memoria y ejecución de pruebas de accesibilidad.
+Ingenieros Senior (2 y 4): Perfilamiento de la aplicación para pruebas de rendimiento a nivel de CPU y Memoria, ejecución de pruebas de accesibilidad, y pruebas de reconocimiento.
