@@ -142,6 +142,11 @@ inconveniente de ser necesario
 ### Retrospectiva Sprint III
 - [Link a la restrospectiva en Miro](https://miro.com/app/board/uXjVKFpb24U=/)
 
+### Burndown Chart Sprint II
+![bd2](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/assets/142272766/b0fbb66c-32ef-4040-bf6c-03bc6e7b6b86)
+
+
+
 ### Pruebas de reconocimiento
 - [Análisis de pruebas de reconocimiento Sprint 3](https://github.com/MISW-4203-Apps-moviles/Proyecto-apps-moviles/wiki/Pruebas-de-reconocimiento)
 
